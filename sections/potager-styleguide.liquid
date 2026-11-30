@@ -8,7 +8,7 @@
 {%- endcomment -%}
 
 {%- liquid
-  assign wordmark = section.settings.wordmark | default: 'Potager'
+  assign wordmark = section.settings.wordmark | default: 'Outside Interests'
   assign legal_name = section.settings.legal_name
   assign icon_names = 'search,user,shopping-bag,menu,x,plus,minus,chevron-down,chevron-right,chevron-left,chevron-up,arrow-right,check,mail,truck,instagram' | split: ','
 -%}
@@ -1135,20 +1135,20 @@
   "settings": [
     {
       "type": "paragraph",
-      "content": "Living reference for the Potager design system. Values come from Theme settings and assets/potager.css."
+      "content": "Living reference for the Outside Interests design system. Values come from Theme settings and assets/potager.css."
     },
     {
       "type": "text",
       "id": "wordmark",
       "label": "Wordmark text",
-      "default": "Potager",
+      "default": "Outside Interests",
       "info": "Temporary brand name. Replace when the final name is confirmed."
     },
     {
       "type": "text",
       "id": "legal_name",
       "label": "Legal name in footer example",
-      "default": "Potager Labs LLC"
+      "default": "Outside Interests"
     }
   ]
 }
