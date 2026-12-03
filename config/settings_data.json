@@ -94,7 +94,7 @@
     "pinterest_link": "https://pinterest.com/shopify",
     "product_grid_font_size": "body-medium",
     "product_grid_center": false,
-    "product_placeholder_image": "shopify://shop_images/potager-photo-coming-soon.jpg",
+    "product_placeholder_image": "shopify://shop_images/outside-interests-photo-coming-soon.jpg",
     "product_grid_aspect_ratio": 1.3,
     "image_hover_enable": false,
     "quickview_enable": false,
@@ -106,9 +106,9 @@
     "product_card_tags_bg_color": "#F4F0E7",
     "form_style": "classic",
     "show_lines": false,
-    "show_newsletter": false,
     "show_labels": true,
     "show_variant_image": false,
+    "show_newsletter": false,
     "final_sale": true,
     "theme_color": "app--182242574337--theme_color",
     "enable_swatches": false,
@@ -163,6 +163,11 @@
     "blocks": {
       "855628211100114053": {
         "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "10653092989201779468": {
+        "type": "shopify://apps/managed-markets/blocks/adaptive_pricing_banner/01a04a8f-9b00-7a7d-a048-ecae6789cdfc",
         "disabled": false,
         "settings": {}
       }
