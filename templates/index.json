@@ -25,7 +25,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>Beautiful spaces aren’t made, they’re grown.</p>",
+            "text": "<p>A considered edit for the garden, the terrace, and the bench.</p>",
             "text_font_size": "body-medium",
             "padding_bottom": 16
           },
@@ -34,11 +34,11 @@
         "button": {
           "type": "button",
           "settings": {
-            "text": "SHOP PRODUCTS",
+            "text": "EXPLORE",
             "link": "shopify://collections/all",
-            "type": "btn--primary",
+            "type": "btn--white",
             "size": "",
-            "style": "btn--solid",
+            "style": "btn--outline",
             "show_arrow": false,
             "full_width": false,
             "padding_bottom": 16
@@ -69,8 +69,8 @@
         "mobile_height": "screen-height-three-quarters--mobile",
         "flex_align_mobile": "align--top-left-mobile",
         "color_scheme": "scheme-4",
-        "show_text_background": true,
-        "overlay_opacity": 0,
+        "show_text_background": false,
+        "overlay_opacity": 50,
         "show_overlay_text": false,
         "padding_top": 0,
         "padding_bottom": 0,

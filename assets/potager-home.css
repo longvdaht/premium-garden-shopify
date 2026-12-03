@@ -105,6 +105,56 @@
   }
 }
 
+/* 1b. Hero text on the photo (Keith, Dec 2026). Untick "Show text background" in the hero
+   settings and the green panel goes away: the text sits bottom-left on the image, over a soft
+   dark-green gradient whose strength is the hero's "Overlay opacity" setting. Tick it again to
+   bring the panel back. */
+.index-hero:has(.hero__content--transparent) .image-overlay {
+  background: linear-gradient(to top, var(--green-deep) 0%, transparent 60%),
+    linear-gradient(to right, var(--green-deep) 0%, transparent 55%);
+}
+.index-hero .hero__content.hero__content--transparent {
+  background: none;
+  box-shadow: none;
+}
+.index-hero .hero__content--transparent .hero__title {
+  color: var(--bone-page);
+}
+.index-hero .hero__content--transparent .hero__description {
+  color: rgba(251, 249, 244, 0.85);
+}
+.index-hero .hero__content--transparent .btn--outline.btn--white:hover {
+  --btn-text-hover: var(--green);
+  background-color: var(--bone-page);
+}
+
+@media (min-width: 769px) {
+  .index-hero .hero__content.hero__content--transparent {
+    width: clamp(320px, 45vw, 620px);
+    padding: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .index-hero:has(.hero__content--transparent) .hero__wrapper {
+    position: relative;
+  }
+  .index-hero:has(.hero__content--transparent) .image-overlay {
+    background: linear-gradient(to top, var(--green-deep) 0%, transparent 65%);
+  }
+  .index-hero:has(.hero__content--transparent) .hero__content__wrapper {
+    position: absolute;
+    inset: 0;
+    z-index: 11;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+  .index-hero .hero__content.hero__content--transparent {
+    padding: var(--space-4) var(--gutter-mobile);
+  }
+}
+
 /* 2. Facts strip (01.2): 3 short facts between thin lines, no icons */
 .section-columns--with-dividers {
   border-top: 1px solid var(--hairline);
