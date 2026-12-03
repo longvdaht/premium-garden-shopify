@@ -220,7 +220,7 @@
           "type": "buttons",
           "settings": {
             "button_text": "ABOUT US",
-            "button_url": "/pages/about",
+            "button_url": "shopify://pages/about-us",
             "button_type": "btn--primary",
             "button_size": "",
             "button_style": "btn--text",

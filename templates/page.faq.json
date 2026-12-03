@@ -86,14 +86,14 @@
           "type": "accordion",
           "settings": {
             "title": "What is your return policy?",
-            "content": "<p>[Answer to be written by the client.]</p>"
+            "content": "<p>Our <a href=\"/policies/refund-policy\" title=\"Refund Policy\">Refund Policy</a> covers change-of-mind returns and damaged, defective or incorrect items.</p>"
           }
         },
         "returns_q2": {
           "type": "accordion",
           "settings": {
             "title": "How do I start a return?",
-            "content": "<p>[Answer to be written by the client.]</p>"
+            "content": "<p>To initiate a return or inquire about your order, please email us at <a href=\"mailto:hello@outsideinterests.co\" title=\"Email hello@outsideinterests.co\">hello@outsideinterests.co</a>, and be sure to include your order number. Wait for our return instructions before sending anything back.</p>"
           }
         },
         "care": {

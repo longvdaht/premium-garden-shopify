@@ -113,14 +113,14 @@
         "facts": {
           "type": "aside_specs",
           "settings": {
-            "rows": "Email | [hello@domain]\nHours | Mon–Fri, [9–5] [timezone]\nShips from | [City, State]\nReturns | [Returns address]"
+            "rows": "Email | hello@outsideinterests.co\nHours | Mon–Fri, [9–5] [timezone]\nShips from | [City, State]\nReturns | Email us with your order number first"
           }
         },
         "note": {
           "type": "aside_text",
           "settings": {
             "title": "Before you write",
-            "text": "<p>Most answers about delivery and returns are already written down.</p><p><a href=\"/policies/shipping-policy\" title=\"Shipping and returns\">Shipping and returns</a></p><p><a href=\"/pages/faqs\" title=\"FAQ\">FAQ</a></p>"
+            "text": "<p>Most answers about delivery and returns are already written down.</p><p><a href=\"/policies/shipping-policy\" title=\"Shipping Policy\">Shipping Policy</a></p><p><a href=\"/policies/refund-policy\" title=\"Refund Policy\">Refund Policy</a></p><p><a href=\"/pages/faqs\" title=\"FAQ\">FAQ</a></p>"
           }
         },
         "social": {
